@@ -1,0 +1,4 @@
+for the balanced symbols problem, I chose stack, because of LIFO principle. It was needed for the bracket matching.
+When opening brackets we push them onto the stack. And then when closing we check if they match the most recent opening bracket.
+Basically we were checking the last one on the stack. the last opened must be the first closed LOFC last opened first closed.
+
