@@ -14,7 +14,12 @@ Output: False
 
 def has_duplicates(product_ids):
     # Your implementation here
-    pass
+    seen = set()
+    for id in product_ids:
+        if id in seen:
+            return True
+        seen.add(id)
+    return False
 
 
 """
@@ -33,13 +38,15 @@ task_queue.remove_oldest_task() → "Email follow-up"
 class TaskQueue:
     def __init__(self):
         # Your initialization here
-        pass
+        self.tasks = []
 
     def add_task(self, task):
-        pass
+        self.tasks.append(task)
 
     def remove_oldest_task(self):
-        pass
+        if not self.tasks:
+            return None
+        return self.tasks.pop(0)
 
 
 """
@@ -57,10 +64,10 @@ tracker.get_unique_count() → 2
 
 class UniqueTracker:
     def __init__(self):
-        pass
+        self.unique_set = set()
 
     def add(self, value):
-        pass
+         self.unique_set.add(value)
 
     def get_unique_count(self):
-        pass
+        return len(self.unique_set)
